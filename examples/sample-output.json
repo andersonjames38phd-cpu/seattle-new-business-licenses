@@ -1,0 +1,38 @@
+[
+  {
+    "businessName": "KADA ANDREW",
+    "tradeName": "ANDREW KADA",
+    "ownershipType": "Sole proprietorship",
+    "naicsCode": "531110",
+    "industry": "Lessors of Residential Buildings and Dwellings",
+    "licenseStartDate": "2026-12-09",
+    "street": "2018 S INGERSOLL PL # C",
+    "city": "SEATTLE",
+    "state": "WA",
+    "zipCode": "98144-2930"
+  },
+  {
+    "businessName": "RADIANT MANIFOLD LLC",
+    "tradeName": null,
+    "ownershipType": "LLC - Multi Member",
+    "naicsCode": "518210",
+    "industry": "Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",
+    "licenseStartDate": "2026-12-09",
+    "street": "3221 23RD AVE S",
+    "city": "SEATTLE",
+    "state": "WA",
+    "zipCode": "98144-6431"
+  },
+  {
+    "businessName": "AHTNA BUILDERS, LLC",
+    "tradeName": null,
+    "ownershipType": "LLC - Single Member",
+    "naicsCode": "236220",
+    "industry": "Commercial and Institutional Building Construction",
+    "licenseStartDate": "2026-12-08",
+    "street": "900 SW 16TH ST",
+    "city": "RENTON",
+    "state": "WA",
+    "zipCode": "98057-2631"
+  }
+]
